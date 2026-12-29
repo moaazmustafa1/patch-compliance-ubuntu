@@ -1,0 +1,22 @@
+NOTE: This is only a simulation!
+      apt-get needs root privileges for real execution.
+      Keep also in mind that locking is deactivated,
+      so don't depend on the relevance to the real current situation!
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libzstd1
+Suggested packages:
+  diffutils-doc python3-crypto
+The following packages will be upgraded:
+  libzstd1 patch python3-jwt zstd
+4 upgraded, 0 newly installed, 0 to remove and 245 not upgraded.
+Inst libzstd1 [1.5.5+dfsg2-2build1.1] (1.5.5+dfsg2-2ubuntu0.1 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [amd64])
+Conf libzstd1 (1.5.5+dfsg2-2ubuntu0.1 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [amd64])
+Inst patch [2.7.6-7build3] (2.7.6-7ubuntu0.24.04.2 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [amd64])
+Inst python3-jwt [2.7.0-1ubuntu0.1] (2.7.0-1ubuntu0.6 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [all])
+Inst zstd [1.5.5+dfsg2-2build1.1] (1.5.5+dfsg2-2ubuntu0.1 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [amd64])
+Conf patch (2.7.6-7ubuntu0.24.04.2 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [amd64])
+Conf python3-jwt (2.7.0-1ubuntu0.6 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [all])
+Conf zstd (1.5.5+dfsg2-2ubuntu0.1 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [amd64])

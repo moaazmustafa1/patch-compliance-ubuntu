@@ -1,0 +1,8 @@
+Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Get:4 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:5 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [55.1 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [76.9 kB]
+Fetched 258 kB in 5s (49.1 kB/s)
+Reading package lists...
